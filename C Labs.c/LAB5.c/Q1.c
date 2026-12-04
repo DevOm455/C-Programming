@@ -1,4 +1,4 @@
-//Write a C program to read a purchase amount. If it is more than 1000, give a 10% discount. Print the discount only when it is given, and always print the amount to pay. (Using if)
+// 1) Write a C program to read a purchase amount. If it is more than 1000, give a 10% discount. Print the discount only when it is given, and always print the amount to pay. (Using if)
 
 
 
