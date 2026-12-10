@@ -1,5 +1,5 @@
 /*
-2. Write a C program to read a date in the form dd/mm/yyyy using one scanf, and print it as ddmm-yyyy. The day and month must always have two digits.
+ Q 2. Write a C program to read a date in the form dd/mm/yyyy using one scanf, and print it as ddmm-yyyy. The day and month must always have two digits.
 Example:
 Input : 15/08/2026 Output: Date in new format: 15-08-2026
 Input : 5/8/2026 Output: Date in new format: 05-08-2026
