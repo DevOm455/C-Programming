@@ -1,5 +1,5 @@
 /*
-1. Write a C program to read an integer, a float and a character in one scanf, and print them with
+Q1. Write a C program to read an integer, a float and a character in one scanf, and print them with
 labels. Print the float with 2 decimal places
 */
 
